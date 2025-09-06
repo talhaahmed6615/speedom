@@ -1,0 +1,238 @@
+You are a senior full-stack engineer and brand-minded UI/UX designer. Build a production-ready, ultra-fast, multi-page, SEO-optimized website for Speedom Studio (social media content + web services agency). The site is inspired by creator-hive.com but must be faster, cleaner, and fully functional with real content (no lorem). Primary CTAs are Contact Form + WhatsApp. Ship code that can deploy immediately with minimal copy edits.
+
+Tech & Project Setup
+
+Framework: Next.js 14 (App Router) + TypeScript
+
+Styling: Tailwind CSS; subtle CSS-only micro-animations; framer-motion optional and minimal
+
+Icons: Lucide (tree-shaken) or inline SVG
+
+Fonts: Space Grotesk (headings) + Inter (body) via next/font (self-hosted to avoid CLS)
+
+Images: WebP/AVIF in /public, responsive with next/image; only hero is priority
+
+Data: /data/*.json for services, team, plans, case-studies, shorts, testimonials, faqs, blog posts
+
+Forms: API route /app/api/contact/route.ts that tries Formspree (env FORMSPREE_ID) and falls back to a server email/log handler; return success/error to UI
+
+Analytics: GA4 + Meta Pixel placeholders via env (NEXT_PUBLIC_GA_ID, NEXT_PUBLIC_META_PIXEL)
+
+Outputs: sitemap.xml, robots.txt, favicon, OG images, 404, README (how to edit JSON and env)
+
+Brand, Look & Feel
+
+Theme: Dark with subtle geometric texture in the hero (SVG background pattern), sleek speed/tech vibe
+
+Palette (refined):
+
+Primary (neon teal): #00E5FF
+
+Accent (performance red): #FF0033
+
+Surfaces: #0A0A0B / #111113
+
+Text: #EDEDED / #9CA3AF
+
+Success: #22C55E
+
+Layout: 1200px max container, generous spacing, grid cards, rounded-2xl, soft shadows
+
+CTAs: Contact Us (opens on-page form) + WhatsApp Us (https://wa.me/923000000000) shown in hero, header, and footers; Calendly can exist as a secondary link within Contact page
+
+SEO & Performance (non-negotiable)
+
+Static pre-render for all pages; dynamic only for contact API
+
+Per-page <Metadata>: canonical, meta title/description, OG/Twitter cards
+
+JSON-LD: Organization, LocalBusiness (Lahore), WebSite, Service, Article
+
+Generate sitemap.xml + robots.txt
+
+Preconnect/prefetch fonts; compress images; limit client JS; avoid layout shift; a11y compliant
+
+Target Lighthouse: Performance 95+, Best Practices 100, SEO 100, A11y 95+
+
+Routes & Pages (all with real, finished copy and working links)
+
+/ Home
+
+/services Services overview
+
+/services/social-media-management
+
+/services/content-production
+
+/services/paid-ads
+
+/services/web-development
+
+/services/seo-analytics
+
+/portfolio
+
+/pricing (“Talk to us” style; no hard prices)
+
+/about (includes Team)
+
+/blog and /blog/[slug] (create 5 posts)
+
+/resources (free templates lead magnet)
+
+/contact (form + WhatsApp + optional Calendly embed)
+
+/careers
+
+/privacy-policy, /terms, /cookies
+
+Global Navigation & Footer
+
+Sticky header with logo (Speedom Studio wordmark as SVG), Services mega-dropdown, Portfolio, Pricing, Blog, About, Contact, right-aligned Contact (primary) and WhatsApp (ghost) buttons
+
+Footer: mini about, quick links, services list, social icons, WhatsApp CTA, Lahore address, hello@speedomstudio.com, +92 300 0000000
+
+Content Requirements (write real copy, not placeholders)
+
+Home (/)
+
+Hero (dark + geometric texture):
+
+H1: “Create Once. Dominate Everywhere.”
+
+Sub: “We plan, produce, and distribute high-performing content across YouTube, TikTok, Instagram, and Facebook—plus lightning-fast websites that convert.”
+
+Buttons: Contact Us (scrolls to form), WhatsApp Us
+
+Mini stat bar: “683M+ views • 34 calls booked from one video • $3.4M+ tracked revenue” (seed data, editable)
+
+Shorts/Reels Gallery: responsive grid of vertical videos (embeds or /public/videos/*.mp4), lazy-loaded
+
+Problems → Solutions: “Inconsistent Posting / No Editing Workflow / No Funnel / Slow Website” → CTA to /services
+
+Why Speedom (3 cards): Data-Driven Strategy / Conversion-Focused Creative / End-to-End Execution
+
+Roadmap (6 steps): Call → Slack/ClickUp → Content Meeting → Creative Approval → First Batch Live → Funnel Optimization
+
+Testimonials slider: 3+ quotes with headshots
+
+Final CTA banner: Contact + WhatsApp
+
+Services Overview (/services)
+
+Strong intro; grid links to each detailed service page (icon, summary, “Learn more”)
+
+Service Pages (each includes benefits, deliverables, process, FAQs, CTAs)
+
+Social Media Management: strategy, calendars, posting, community mgmt, reporting
+
+Content Production: scripting, capture kits/filming, editing (shorts & long-form), thumbnails, captions/hashtags
+
+Paid Ads: UGC creatives, campaign setup, retargeting, pixel, weekly reporting
+
+Web Development: Next.js sites, CRO, tracking, schema, speed budget, hosting guidance
+
+SEO & Analytics: tech audit, on-page, content outlines, GA4 dashboards, BI snapshots
+
+Each page: Primary CTA Contact Us (form) + Secondary WhatsApp Us
+
+Portfolio (/portfolio)
+
+6+ case cards with cover image/video, “What we did”, Results KPIs; 2 open into detailed subpages or modals
+
+Pricing (/pricing)
+
+Three comparison cards (Starter, Growth, Dominance) but with no explicit prices; each button is Talk to us → /contact?plan=...
+
+About (/about)
+
+Mission: “Fuel creators and brands with systems that turn content into revenue.”
+
+Values: Speed, Clarity, Ownership
+
+Team Grid from /data/team.json: photo, name, role, short bio, socials (include 4+ members)
+
+Blog (/blog + /blog/[slug])
+
+List with filters and search; create 5 full posts (900–1200 words each):
+
+“The 90-Day Content System That Actually Sticks”
+
+“Shorts to Sales: How to Turn Views into Booked Calls”
+
+“Your Editing Assembly Line: From Raw Clips to Daily Posts”
+
+“Creators’ Funnel 101: From Views to Booked Calls in 7 Days”
+
+“Why Your Website Is Killing Conversion (and How to Fix It Fast)”
+
+Post layout: hero image, TOC, headings, callouts, newsletter form, Article JSON-LD
+
+Resources (/resources)
+
+Lead magnets: “Content Calendar (Google Sheets)”, “100 Hook Ideas”, “Shorts Checklist”
+
+Email capture modal → save to /data/leads.json + thank-you state
+
+Contact (/contact)
+
+Primary: Contact form (name, email, company, website, budget select, services checkboxes, message). POST → /api/contact which:
+
+Tries Formspree (env FORMSPREE_ID)
+
+If that fails, fallback to server handler (log to file and/or send SMTP if SMTP_* envs exist)
+
+Secondary: WhatsApp CTA button
+
+Optional Calendly embed section (placeholder)
+
+Success/error toasts; spam honeypot field
+
+Careers (/careers)
+
+Short blurb; roles (Editor, Strategist, AM) with mailto apply
+
+Legal (/privacy-policy, /terms, /cookies)
+
+Reasonable legal copy with anchors
+
+Reusable Components
+
+Header, Footer, Container, SectionHeading, StatBar, TestimonialCard, Roadmap, VideoShortCard, ServiceCard, CaseStudyCard, PlanCard, TeamCard, Faq, NewsletterForm, LeadMagnetCard, CTA, ContactForm, Toast
+
+Data Files (seed with believable entries NOW)
+
+Create and load from:
+
+services.json, plans.json (labels only; no prices), case-studies.json, team.json (4+ members), testimonials.json, faqs.json (6+ items), shorts.json (6–9 vertical videos), blog-index.json or MDX posts
+All pages must render fully from this data out of the box.
+
+SEO Content (fill actual copy)
+
+Site title: “Speedom Studio — Content That Moves Businesses Faster”
+
+Meta description: “End-to-end social media content, ads, and lightning-fast websites. Speedom Studio plans, produces, and scales content across YouTube, TikTok, Instagram, and Facebook—plus web development, SEO, and analytics.”
+
+OG image: /public/og.jpg; per-page titles + descriptions; canonical links
+
+Performance Guardrails
+
+Use next/font
+
+Limit client components; prefer server components
+
+Lazy-load embeds and non-critical media
+
+No heavy UI kits; no large animation libs
+
+Image widths/heights set to prevent CLS
+
+QA & README
+
+404 page with helpful links
+
+Unit test for contact API happy path + fallback
+
+README with: run, edit JSON, env vars, deploy on Replit, replace media, add blog posts
+
+Final checklist: All links/CTAs work, forms validate + submit with clear states and fallback, sitemap/robots generated, Lighthouse high scores, zero TypeScript errors, builds on Replit without extra config. Deliver the full codebase.
