@@ -1,0 +1,111 @@
+[
+  {
+    "id": "techflow-transformation",
+    "title": "From 5K to 50K: TechFlow's Social Media Transformation",
+    "client": "TechFlow Solutions",
+    "category": "Social Media Growth",
+    "description": "Complete social media overhaul that resulted in 10x follower growth and 300% sales increase within 90 days through strategic content and funnel optimization.",
+    "challenge": "TechFlow had inconsistent posting, low engagement, and no clear path from social media to sales. Their content lacked strategy and failed to showcase their technical expertise effectively.",
+    "solution": "We implemented a comprehensive content strategy focused on thought leadership, created a systematic posting schedule, and built conversion funnels that guided followers to sales calls.",
+    "results": [
+      "10x follower growth (5K to 50K) in 3 months",
+      "300% increase in qualified sales leads",
+      "400% improvement in engagement rates",
+      "Generated $2.1M in tracked revenue from social media"
+    ],
+    "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "videoUrl": "https://example.com/video",
+    "tags": ["Social Media", "B2B", "Lead Generation", "Tech"],
+    "featured": true
+  },
+  {
+    "id": "ecobeauty-viral-success",
+    "title": "EcoBeauty's Viral Content Strategy",
+    "client": "EcoBeauty",
+    "category": "Viral Marketing",
+    "description": "Viral content campaign that generated 15 million views across platforms and positioned EcoBeauty as a leading sustainable beauty brand.",
+    "challenge": "EcoBeauty struggled to communicate their sustainability message in an engaging way. Their content was educational but failed to go viral or drive significant brand awareness.",
+    "solution": "We created a series of behind-the-scenes content showing their sustainable production process, combined with trend-based content that naturally incorporated their values.",
+    "results": [
+      "15M+ total video views across platforms",
+      "500% increase in brand awareness metrics",
+      "200% growth in website traffic from social media",
+      "Featured in 3 major sustainability publications"
+    ],
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "tags": ["Viral Marketing", "Sustainability", "Beauty", "Content Strategy"],
+    "featured": true
+  },
+  {
+    "id": "growthlab-conversion-optimization",
+    "title": "GrowthLab's Conversion Rate Breakthrough",
+    "client": "GrowthLab",
+    "category": "Conversion Optimization",
+    "description": "Complete funnel redesign and content optimization that increased conversion rates by 180% and reduced customer acquisition costs by 45%.",
+    "challenge": "GrowthLab had high traffic but low conversion rates. Their content attracted viewers but failed to convert them into paying customers effectively.",
+    "solution": "We analyzed their entire customer journey, optimized every touchpoint, and created content specifically designed to move prospects through the sales funnel.",
+    "results": [
+      "180% increase in conversion rates",
+      "45% reduction in customer acquisition cost",
+      "250% improvement in lead quality",
+      "$1.8M additional revenue in 6 months"
+    ],
+    "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "tags": ["Conversion Optimization", "Marketing", "Analytics", "ROI"],
+    "featured": false
+  },
+  {
+    "id": "healthtech-thought-leadership",
+    "title": "HealthTech's Thought Leadership Campaign",
+    "client": "HealthTech Innovations",
+    "category": "Thought Leadership",
+    "description": "Strategic thought leadership campaign that positioned the founders as industry experts and generated qualified B2B leads.",
+    "challenge": "HealthTech needed to establish credibility in a competitive market and attract enterprise clients who required proven expertise before making purchasing decisions.",
+    "solution": "We developed a content strategy focused on sharing industry insights, case studies, and forward-thinking perspectives that demonstrated their expertise.",
+    "results": [
+      "300% increase in qualified enterprise leads",
+      "Featured as speakers at 5 major industry conferences",
+      "50% reduction in sales cycle length",
+      "Established partnerships with 3 Fortune 500 companies"
+    ],
+    "image": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "tags": ["B2B", "Healthcare", "Thought Leadership", "Enterprise"],
+    "featured": false
+  },
+  {
+    "id": "digital-dynamics-rebrand",
+    "title": "Digital Dynamics' Complete Brand Transformation",
+    "client": "Digital Dynamics",
+    "category": "Brand Transformation",
+    "description": "End-to-end rebrand including new website, content strategy, and social media presence that resulted in 250% business growth.",
+    "challenge": "Digital Dynamics had an outdated brand that didn't reflect their modern capabilities. Their content was inconsistent and failed to attract their ideal clients.",
+    "solution": "We created a complete brand overhaul including new visual identity, messaging framework, website redesign, and comprehensive content strategy.",
+    "results": [
+      "250% increase in overall business revenue",
+      "400% improvement in website conversion rates",
+      "150% growth in social media engagement",
+      "Won 'Agency of the Year' award in their market"
+    ],
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "tags": ["Branding", "Web Design", "Content Strategy", "Agency"],
+    "featured": false
+  },
+  {
+    "id": "startup-accelerator-success",
+    "title": "Startup Accelerator's Multi-Platform Domination",
+    "client": "Innovation Accelerator",
+    "category": "Multi-Platform Strategy",
+    "description": "Comprehensive multi-platform strategy that increased program applications by 400% and established the accelerator as a top-tier program.",
+    "challenge": "The accelerator struggled to attract high-quality startup applications and competed with well-established programs for the best entrepreneurs.",
+    "solution": "We created platform-specific content strategies for LinkedIn, Twitter, YouTube, and Instagram, each targeting different segments of the startup ecosystem.",
+    "results": [
+      "400% increase in program applications",
+      "Ranked #3 accelerator program nationally",
+      "300% growth in social media following",
+      "Featured in TechCrunch and major startup publications"
+    ],
+    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    "tags": ["Startups", "Multi-Platform", "B2B", "Education"],
+    "featured": false
+  }
+]

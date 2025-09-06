@@ -1,0 +1,272 @@
+[
+  {
+    "id": "social-media-management",
+    "name": "Social Media Management",
+    "slug": "social-media-management",
+    "description": "Transform your social media presence into a revenue-generating machine with our comprehensive management services. We handle everything from strategy development to daily posting, community management, and performance optimization across all major platforms.",
+    "shortDescription": "Strategic social media management that turns followers into customers through data-driven content and engagement strategies.",
+    "icon": "📱",
+    "benefits": [
+      "Custom content strategy tailored to your brand and audience",
+      "Daily posting and scheduling across all platforms",
+      "Community management and audience engagement",
+      "Monthly performance reports with actionable insights",
+      "Platform-specific optimization for maximum reach",
+      "Hashtag research and trend analysis",
+      "Brand voice development and consistency",
+      "Crisis management and reputation monitoring"
+    ],
+    "deliverables": [
+      "Comprehensive social media audit and strategy document",
+      "Content calendar with 30+ posts per month per platform",
+      "Custom graphics and visual content creation",
+      "Daily community management and response handling",
+      "Weekly performance reports with growth metrics",
+      "Monthly strategy optimization meetings",
+      "Platform-specific best practices implementation",
+      "Brand guidelines for social media presence"
+    ],
+    "process": [
+      "Social media audit and competitor analysis",
+      "Strategy development and content planning",
+      "Content creation and approval workflow setup",
+      "Daily posting and community management",
+      "Weekly performance monitoring and optimization",
+      "Monthly strategy reviews and updates"
+    ],
+    "faqs": [
+      {
+        "question": "Which platforms do you manage?",
+        "answer": "We manage all major social media platforms including Instagram, Facebook, TikTok, YouTube, LinkedIn, and Twitter. We focus on the platforms where your target audience is most active."
+      },
+      {
+        "question": "How do you measure success?",
+        "answer": "We track meaningful metrics like engagement rates, reach, website traffic, lead generation, and conversion rates. We provide detailed monthly reports showing your progress toward business goals."
+      },
+      {
+        "question": "Do you create all the content?",
+        "answer": "Yes, we handle all content creation including graphics, captions, hashtags, and video editing. We work with your brand guidelines to ensure consistency while optimizing for each platform's best practices."
+      },
+      {
+        "question": "How quickly will I see results?",
+        "answer": "You'll typically see improvements in engagement and reach within the first 30 days. Significant follower growth and business impact usually occur within 60-90 days of consistent strategy implementation."
+      }
+    ]
+  },
+  {
+    "id": "content-production",
+    "name": "Content Production",
+    "slug": "content-production",
+    "description": "End-to-end content production services that turn your ideas into viral-worthy content. From scripting and filming to professional editing and optimization, we create content that stops the scroll and drives action.",
+    "shortDescription": "Professional video production and editing services optimized for social media platforms and maximum engagement.",
+    "icon": "🎬",
+    "benefits": [
+      "Professional scripting for maximum engagement",
+      "High-quality video production and editing",
+      "Platform-specific content optimization",
+      "Thumbnail design and A/B testing",
+      "Caption writing and hashtag research",
+      "Content repurposing across multiple formats",
+      "Trend integration and viral optimization",
+      "Performance tracking and iteration"
+    ],
+    "deliverables": [
+      "Custom scripts for long-form and short-form content",
+      "Professional video editing with motion graphics",
+      "Platform-optimized thumbnails and cover images",
+      "Engaging captions with strategic call-to-actions",
+      "Hashtag strategies for maximum discoverability",
+      "Content calendar with publishing schedule",
+      "Multiple format versions (Reels, TikToks, YouTube Shorts)",
+      "Performance analytics and optimization recommendations"
+    ],
+    "process": [
+      "Content strategy and scripting phase",
+      "Pre-production planning and shot lists",
+      "Filming guidance or remote direction",
+      "Professional editing and post-production",
+      "Platform optimization and formatting",
+      "Publishing and performance monitoring"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need to provide raw footage?",
+        "answer": "We can work with your existing footage or provide filming guidance for DIY shoots. We also offer on-location filming services in the Lahore area or can connect you with trusted videographers worldwide."
+      },
+      {
+        "question": "How long does the editing process take?",
+        "answer": "Standard turnaround time is 3-5 business days for short-form content and 7-10 days for long-form videos. Rush orders can be accommodated with additional fees."
+      },
+      {
+        "question": "What if I don't like the final edit?",
+        "answer": "We include up to 3 rounds of revisions in our standard package. We work closely with you during the approval process to ensure the final product exceeds your expectations."
+      },
+      {
+        "question": "Can you help with content ideas?",
+        "answer": "Absolutely! We provide comprehensive content strategy including trending topics, viral formats, and ideas tailored to your niche and audience preferences."
+      }
+    ]
+  },
+  {
+    "id": "paid-ads",
+    "name": "Paid Advertising",
+    "slug": "paid-ads",
+    "description": "Drive targeted traffic and conversions with our data-driven paid advertising campaigns. We create compelling UGC-style ads, optimize for maximum ROI, and scale winning campaigns across Facebook, Instagram, Google, and TikTok.",
+    "shortDescription": "Performance-focused paid advertising campaigns that generate leads and sales through strategic targeting and optimization.",
+    "icon": "🎯",
+    "benefits": [
+      "UGC-style creative development for higher conversion rates",
+      "Advanced audience targeting and segmentation",
+      "Multi-platform campaign management",
+      "Conversion tracking and attribution setup",
+      "A/B testing for continuous optimization",
+      "Retargeting campaigns for warm audiences",
+      "Budget optimization and scaling strategies",
+      "Weekly performance reports and insights"
+    ],
+    "deliverables": [
+      "Campaign strategy and audience research",
+      "Custom ad creative in multiple formats",
+      "Landing page optimization recommendations",
+      "Pixel setup and conversion tracking implementation",
+      "Daily campaign monitoring and optimization",
+      "Weekly performance reports with insights",
+      "Monthly scaling strategy meetings",
+      "Competitor analysis and market insights"
+    ],
+    "process": [
+      "Market research and competitor analysis",
+      "Campaign strategy and creative planning",
+      "Ad creation and landing page setup",
+      "Campaign launch and initial optimization",
+      "Daily monitoring and bid adjustments",
+      "Weekly reporting and strategy refinement"
+    ],
+    "faqs": [
+      {
+        "question": "What's the minimum ad spend required?",
+        "answer": "We recommend a minimum monthly ad spend of $2,000 to generate meaningful data and results. This allows for proper testing and optimization across multiple campaigns and audiences."
+      },
+      {
+        "question": "How do you track ROI?",
+        "answer": "We implement comprehensive tracking including Facebook Pixel, Google Analytics, and UTM parameters. We track everything from click-through rates to final sales, providing clear ROI calculations."
+      },
+      {
+        "question": "Which platforms do you advertise on?",
+        "answer": "We manage campaigns on Facebook, Instagram, Google Ads, YouTube, TikTok, and LinkedIn. Platform selection depends on your target audience and business objectives."
+      },
+      {
+        "question": "How quickly will I see results?",
+        "answer": "You'll typically see initial results within 7-14 days. Significant performance improvements and scaling usually occur within 30-45 days as we optimize based on data."
+      }
+    ]
+  },
+  {
+    "id": "web-development",
+    "name": "Web Development",
+    "slug": "web-development",
+    "description": "Lightning-fast, conversion-optimized websites built with Next.js and modern technologies. We create websites that not only look stunning but also drive business results through strategic design and performance optimization.",
+    "shortDescription": "High-performance website development focused on conversions, speed, and user experience optimization.",
+    "icon": "💻",
+    "benefits": [
+      "Next.js development for optimal performance",
+      "Conversion rate optimization (CRO) implementation",
+      "Mobile-first responsive design",
+      "SEO optimization and technical setup",
+      "Page speed optimization for better rankings",
+      "Analytics and tracking implementation",
+      "Security best practices and SSL setup",
+      "Ongoing maintenance and support"
+    ],
+    "deliverables": [
+      "Custom website design and development",
+      "Mobile-responsive layouts for all devices",
+      "SEO-optimized structure and metadata",
+      "Google Analytics and conversion tracking setup",
+      "Contact forms and lead capture systems",
+      "Performance optimization for 95+ PageSpeed scores",
+      "Security implementation and SSL certificates",
+      "Training documentation and handover"
+    ],
+    "process": [
+      "Discovery call and requirements gathering",
+      "Wireframing and design mockup creation",
+      "Development and responsive implementation",
+      "Content integration and SEO optimization",
+      "Testing across devices and browsers",
+      "Launch and performance monitoring setup"
+    ],
+    "faqs": [
+      {
+        "question": "How long does website development take?",
+        "answer": "Standard business websites take 2-4 weeks from start to finish. Complex e-commerce or custom functionality may require 4-8 weeks. We provide detailed timelines during the planning phase."
+      },
+      {
+        "question": "Do you provide hosting and maintenance?",
+        "answer": "We can recommend reliable hosting providers and offer ongoing maintenance packages. We also provide training so you can manage basic updates yourself if preferred."
+      },
+      {
+        "question": "Will my website be mobile-friendly?",
+        "answer": "Absolutely! All our websites are built mobile-first and tested across all devices. With mobile traffic representing 60%+ of web visits, mobile optimization is a top priority."
+      },
+      {
+        "question": "Can you improve my existing website?",
+        "answer": "Yes! We offer website audits, performance optimization, and conversion rate optimization for existing sites. We can also help with redesigns and platform migrations."
+      }
+    ]
+  },
+  {
+    "id": "seo-analytics",
+    "name": "SEO & Analytics",
+    "slug": "seo-analytics",
+    "description": "Comprehensive SEO strategies and analytics setup that drive organic traffic and provide actionable insights. We optimize your online presence for search engines while implementing tracking that shows exactly what's working.",
+    "shortDescription": "Technical SEO optimization and analytics implementation for improved search rankings and data-driven decision making.",
+    "icon": "📈",
+    "benefits": [
+      "Technical SEO audit and optimization",
+      "Keyword research and content strategy",
+      "On-page optimization for better rankings",
+      "Google Analytics 4 setup and configuration",
+      "Custom dashboards and reporting",
+      "Conversion tracking and goal setup",
+      "Local SEO optimization for businesses",
+      "Monthly SEO performance reports"
+    ],
+    "deliverables": [
+      "Comprehensive SEO audit with action items",
+      "Keyword strategy and content recommendations",
+      "Technical SEO fixes and optimizations",
+      "Google Analytics 4 setup and configuration",
+      "Custom reporting dashboards",
+      "Monthly SEO performance reports",
+      "Local business optimization (if applicable)",
+      "Ongoing monitoring and recommendations"
+    ],
+    "process": [
+      "Complete website and SEO audit",
+      "Keyword research and competitor analysis",
+      "Technical SEO implementation",
+      "Analytics setup and configuration",
+      "Content optimization and recommendations",
+      "Monthly monitoring and reporting"
+    ],
+    "faqs": [
+      {
+        "question": "How long does SEO take to show results?",
+        "answer": "SEO is a long-term strategy. You'll typically see initial improvements in 3-6 months, with significant results in 6-12 months. Technical fixes can show faster results, while content and authority building take longer."
+      },
+      {
+        "question": "What analytics platforms do you work with?",
+        "answer": "We specialize in Google Analytics 4, Google Search Console, and Google Tag Manager. We can also integrate with other platforms like Facebook Analytics, LinkedIn Analytics, and custom tracking solutions."
+      },
+      {
+        "question": "Do you guarantee ranking improvements?",
+        "answer": "While we can't guarantee specific rankings (no legitimate SEO agency can), we do guarantee measurable improvements in technical SEO health, organic traffic, and search visibility based on our proven strategies."
+      },
+      {
+        "question": "Can you help with local SEO?",
+        "answer": "Yes! We optimize Google My Business profiles, local citations, and location-based content to help businesses rank better in local search results and attract nearby customers."
+      }
+    ]
+  }
+]

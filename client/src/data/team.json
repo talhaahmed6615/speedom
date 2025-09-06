@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ahmed-hassan",
+    "name": "Ahmed Hassan",
+    "role": "Founder & Creative Director",
+    "bio": "Visionary creative director with 8+ years building viral content strategies for Fortune 500 companies and emerging brands.",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150",
+    "linkedin": "https://linkedin.com/in/ahmed-hassan",
+    "twitter": "https://twitter.com/ahmed_hassan"
+  },
+  {
+    "id": "sara-malik",
+    "name": "Sara Malik",
+    "role": "Head of Strategy",
+    "bio": "Data-driven strategist who transforms analytics into actionable content plans that consistently deliver 200%+ engagement growth.",
+    "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150",
+    "linkedin": "https://linkedin.com/in/sara-malik",
+    "twitter": "https://twitter.com/sara_malik"
+  },
+  {
+    "id": "omar-sheikh",
+    "name": "Omar Sheikh",
+    "role": "Lead Video Editor",
+    "bio": "Award-winning editor specializing in viral short-form content with expertise in motion graphics and platform optimization.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150",
+    "linkedin": "https://linkedin.com/in/omar-sheikh"
+  },
+  {
+    "id": "fatima-khan",
+    "name": "Fatima Khan",
+    "role": "Performance Marketing Manager",
+    "bio": "Conversion optimization expert who scales ad campaigns from startup budgets to 7-figure monthly spends with consistent ROI.",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150",
+    "linkedin": "https://linkedin.com/in/fatima-khan"
+  }
+]

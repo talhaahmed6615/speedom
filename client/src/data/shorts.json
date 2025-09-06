@@ -1,0 +1,66 @@
+[
+  {
+    "id": "brand-story-video",
+    "title": "Brand Story Video",
+    "views": "2.3M",
+    "likes": "34k",
+    "thumbnail": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video1"
+  },
+  {
+    "id": "product-demo",
+    "title": "Product Demo",
+    "views": "1.8M",
+    "likes": "28k",
+    "thumbnail": "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video2"
+  },
+  {
+    "id": "bts-content",
+    "title": "BTS Content",
+    "views": "956k",
+    "likes": "19k",
+    "thumbnail": "https://images.unsplash.com/photo-1533750516457-a7f992034fec?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video3"
+  },
+  {
+    "id": "how-to-tutorial",
+    "title": "How-To Tutorial",
+    "views": "1.2M",
+    "likes": "22k",
+    "thumbnail": "https://images.unsplash.com/photo-1493612276216-ee3925520721?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video4"
+  },
+  {
+    "id": "client-success-story",
+    "title": "Client Success Story",
+    "views": "842k",
+    "likes": "15k",
+    "thumbnail": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video5"
+  },
+  {
+    "id": "quick-tip",
+    "title": "Quick Marketing Tip",
+    "views": "1.5M",
+    "likes": "31k",
+    "thumbnail": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video6"
+  },
+  {
+    "id": "trending-topic",
+    "title": "Trending Topic Response",
+    "views": "2.1M",
+    "likes": "38k",
+    "thumbnail": "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video7"
+  },
+  {
+    "id": "team-spotlight",
+    "title": "Team Spotlight",
+    "views": "687k",
+    "likes": "12k",
+    "thumbnail": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=711",
+    "videoUrl": "https://example.com/video8"
+  }
+]

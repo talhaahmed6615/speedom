@@ -1,0 +1,59 @@
+[
+  {
+    "id": "starter",
+    "name": "Starter",
+    "subtitle": "Perfect for small businesses getting started",
+    "description": "Essential social media management and content creation to establish your online presence and start building an engaged audience.",
+    "features": [
+      "Social media strategy development",
+      "15 posts per month across 2 platforms",
+      "Basic graphic design and content creation",
+      "Community management (respond to comments/messages)",
+      "Monthly performance reports",
+      "Email support with 24-hour response time"
+    ],
+    "popular": false,
+    "ctaText": "Talk to Us",
+    "ctaUrl": "/contact?plan=starter"
+  },
+  {
+    "id": "growth",
+    "name": "Growth",
+    "subtitle": "Ideal for businesses ready to scale",
+    "description": "Comprehensive content production and marketing strategy designed to accelerate growth and drive meaningful business results.",
+    "features": [
+      "Multi-platform content strategy",
+      "30+ posts per month across 3-4 platforms",
+      "Professional video production and editing",
+      "Paid advertising campaign management",
+      "Weekly performance optimization",
+      "Monthly strategy calls",
+      "Priority support with 12-hour response time",
+      "Custom lead magnets and landing pages"
+    ],
+    "popular": true,
+    "ctaText": "Get Started",
+    "ctaUrl": "/contact?plan=growth"
+  },
+  {
+    "id": "dominance",
+    "name": "Dominance",
+    "subtitle": "For businesses ready to dominate their market",
+    "description": "Full-service content and marketing solution with dedicated team, advanced strategies, and everything needed to become the leader in your industry.",
+    "features": [
+      "Dedicated account manager and creative team",
+      "50+ pieces of content per month",
+      "Advanced video production with motion graphics",
+      "Multi-channel advertising campaigns",
+      "Custom website development and optimization",
+      "SEO and analytics implementation",
+      "Bi-weekly strategy sessions",
+      "24/7 priority support",
+      "Exclusive access to new features and strategies",
+      "Quarterly business growth reviews"
+    ],
+    "popular": false,
+    "ctaText": "Dominate Now",
+    "ctaUrl": "/contact?plan=dominance"
+  }
+]

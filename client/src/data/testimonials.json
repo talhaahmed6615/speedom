@@ -1,0 +1,47 @@
+[
+  {
+    "id": "alex-chen",
+    "name": "Alex Chen",
+    "title": "CEO",
+    "company": "TechFlow Solutions",
+    "content": "Speedom Studio transformed our social media presence completely. We went from 5k to 50k followers in just 3 months, and more importantly, our sales increased by 300%. Their content doesn't just look good—it converts.",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
+    "rating": 5
+  },
+  {
+    "id": "sarah-johnson",
+    "name": "Sarah Johnson",
+    "title": "Founder",
+    "company": "EcoBeauty",
+    "content": "The content quality is incredible, but what impressed me most is how they understand the business side. Every video is designed to drive conversions, not just views. Our cost per acquisition dropped by 60%.",
+    "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
+    "rating": 5
+  },
+  {
+    "id": "marcus-rodriguez",
+    "name": "Marcus Rodriguez",
+    "title": "Marketing Director",
+    "company": "GrowthLab",
+    "content": "Working with Speedom is like having a full creative team without the overhead. They handle everything and the results speak for themselves. Our organic reach increased by 400% in just two months.",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
+    "rating": 5
+  },
+  {
+    "id": "priya-patel",
+    "name": "Priya Patel",
+    "title": "Co-Founder",
+    "company": "HealthTech Innovations",
+    "content": "Their strategic approach to content creation is unmatched. They don't just create content; they create content systems that scale. Our lead generation increased by 250% within the first quarter.",
+    "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
+    "rating": 5
+  },
+  {
+    "id": "david-kim",
+    "name": "David Kim",
+    "title": "Creative Director",
+    "company": "Digital Dynamics",
+    "content": "The speed and quality of their work is phenomenal. They understand trends before they become trends and their content consistently outperforms industry benchmarks. Highly recommended.",
+    "avatar": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&h=100",
+    "rating": 5
+  }
+]
