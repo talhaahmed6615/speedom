@@ -37,7 +37,7 @@ const Blog = () => {
   }, []);
 
   // Get unique categories
-  const categories = posts ? ["all", ...new Set(posts.map(post => post.category))] : ["all"];
+  const categories = posts ? ["all", ...Array.from(new Set(posts.map(post => post.category || "")))] : ["all"];
   
   // Filter posts based on search and category
   const filteredPosts = posts?.filter(post => {

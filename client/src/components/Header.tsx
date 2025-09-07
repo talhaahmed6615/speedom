@@ -140,6 +140,23 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="flex items-center space-x-4">
+            <Link 
+              href="/login" 
+              className={`transition-colors ${
+                isActive('/login') ? 'text-primary' : 'text-text-secondary hover:text-primary'
+              }`}
+              data-testid="link-login"
+            >
+              Login
+            </Link>
+            <Link href="/register" data-testid="link-register">
+              <Button 
+                variant="outline" 
+                className="border-white/20 text-text-primary hover:bg-white/5 rounded-xl"
+              >
+                Register
+              </Button>
+            </Link>
             <Link href="/contact" data-testid="link-contact">
               <Button 
                 className="bg-primary text-black hover:bg-primary/90 font-medium rounded-xl"
@@ -204,6 +221,20 @@ const Header = () => {
                     data-testid="mobile-link-about"
                   >
                     About
+                  </Link>
+                  <Link 
+                    href="/login" 
+                    className="text-lg font-medium text-text-primary hover:text-primary transition-colors"
+                    data-testid="mobile-link-login"
+                  >
+                    Login
+                  </Link>
+                  <Link 
+                    href="/register" 
+                    className="text-lg font-medium text-text-primary hover:text-primary transition-colors"
+                    data-testid="mobile-link-register"
+                  >
+                    Register
                   </Link>
                   <div className="pt-6 border-t border-white/10">
                     <Link href="/contact" className="block" data-testid="mobile-link-contact">

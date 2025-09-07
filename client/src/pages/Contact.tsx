@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
 import { useEffect } from "react";
+import { Button } from "@/components/ui/button";
 
 const Contact = () => {
   useEffect(() => {

@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { useEffect } from "react";
 import { initGA } from "./lib/analytics";
 import { useAnalytics } from "./hooks/use-analytics";
+import { AuthProvider, withAdminAuth } from "./hooks/useAuth";
 
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
@@ -21,7 +22,14 @@ import Careers from "@/pages/Careers";
 import Privacy from "@/pages/Privacy";
 import Terms from "@/pages/Terms";
 import Cookies from "@/pages/Cookies";
+import Login from "@/pages/Login";
+import Register from "@/pages/Register";
+import AdminDashboard, { AdminOverview } from "@/pages/AdminDashboard";
 import NotFound from "@/pages/not-found";
+
+// Wrap admin dashboard with authentication
+const ProtectedAdminDashboard = withAdminAuth(AdminDashboard);
+const ProtectedAdminOverview = withAdminAuth(AdminOverview);
 
 function Router() {
   // Track page views when routes change
@@ -43,6 +51,15 @@ function Router() {
       <Route path="/privacy-policy" component={Privacy} />
       <Route path="/terms" component={Terms} />
       <Route path="/cookies" component={Cookies} />
+      
+      {/* Authentication routes */}
+      <Route path="/login" component={Login} />
+      <Route path="/register" component={Register} />
+      
+      {/* Admin routes */}
+      <Route path="/admin" component={ProtectedAdminDashboard} />
+      <Route path="/admin/:rest*" component={ProtectedAdminDashboard} />
+      
       <Route component={NotFound} />
     </Switch>
   );
@@ -62,10 +79,12 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen bg-surface-100 text-text-primary">
-          <Router />
-        </div>
-        <Toaster />
+        <AuthProvider>
+          <div className="min-h-screen bg-surface-100 text-text-primary">
+            <Router />
+            <Toaster />
+          </div>
+        </AuthProvider>
       </TooltipProvider>
     </QueryClientProvider>
   );

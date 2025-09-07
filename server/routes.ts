@@ -1,8 +1,9 @@
 import type { Express, Request, Response } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertContactSubmissionSchema, insertNewsletterSubscriptionSchema } from "@shared/schema";
+import { insertContactSubmissionSchema, insertNewsletterSubscriptionSchema, insertUserSchema, insertBlogPostSchema } from "@shared/schema";
 import { z } from "zod";
+import { AuthService, authenticateToken, requireAdmin, optionalAuth, AuthRequest } from "./auth";
 
 // Import JSON data
 import servicesData from "../client/src/data/services.json";
@@ -16,6 +17,113 @@ import plansData from "../client/src/data/plans.json";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   
+  // Authentication routes
+  app.post("/api/auth/register", async (req: Request, res: Response) => {
+    try {
+      const userData = insertUserSchema.parse(req.body);
+      
+      // Check if user already exists
+      const existingUser = await storage.getUserByUsername(userData.username);
+      if (existingUser) {
+        return res.status(400).json({ error: "Username already exists" });
+      }
+      
+      const existingEmail = await storage.getUserByEmail(userData.email);
+      if (existingEmail) {
+        return res.status(400).json({ error: "Email already exists" });
+      }
+      
+      // Hash password
+      const hashedPassword = await AuthService.hashPassword(userData.password);
+      
+      // Create user
+      const user = await storage.createUser({
+        ...userData,
+        password: hashedPassword,
+      });
+      
+      // Generate token
+      const token = AuthService.generateToken(user);
+      
+      res.status(201).json({
+        message: "User created successfully",
+        token,
+        user: {
+          id: user.id,
+          username: user.username,
+          email: user.email,
+          role: user.role,
+        },
+      });
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ error: "Invalid input", details: error.errors });
+      }
+      console.error("Registration error:", error);
+      res.status(500).json({ error: "Internal server error" });
+    }
+  });
+
+  app.post("/api/auth/login", async (req: Request, res: Response) => {
+    try {
+      const { username, password } = req.body;
+      
+      if (!username || !password) {
+        return res.status(400).json({ error: "Username and password required" });
+      }
+      
+      // Find user
+      const user = await storage.getUserByUsername(username);
+      if (!user) {
+        return res.status(401).json({ error: "Invalid credentials" });
+      }
+      
+      // Verify password
+      const isValidPassword = await AuthService.comparePassword(password, user.password);
+      if (!isValidPassword) {
+        return res.status(401).json({ error: "Invalid credentials" });
+      }
+      
+      // Generate token
+      const token = AuthService.generateToken(user);
+      
+      res.json({
+        message: "Login successful",
+        token,
+        user: {
+          id: user.id,
+          username: user.username,
+          email: user.email,
+          role: user.role,
+        },
+      });
+    } catch (error) {
+      console.error("Login error:", error);
+      res.status(500).json({ error: "Internal server error" });
+    }
+  });
+
+  app.get("/api/auth/me", authenticateToken, async (req: AuthRequest, res: Response) => {
+    try {
+      const user = await storage.getUserById(req.user!.id);
+      if (!user) {
+        return res.status(404).json({ error: "User not found" });
+      }
+      
+      res.json({
+        user: {
+          id: user.id,
+          username: user.username,
+          email: user.email,
+          role: user.role,
+        },
+      });
+    } catch (error) {
+      console.error("Get user error:", error);
+      res.status(500).json({ error: "Internal server error" });
+    }
+  });
+
   // Data API endpoints
   app.get("/api/services", (req: Request, res: Response) => {
     res.json(servicesData);
@@ -157,8 +265,35 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Blog API endpoints
+  app.get("/api/blog", async (req: Request, res: Response) => {
+    try {
+      const posts = await storage.getPublishedBlogPosts();
+      res.json(posts);
+    } catch (error) {
+      console.error("Error fetching blog posts:", error);
+      res.status(500).json({ error: "Failed to fetch blog posts" });
+    }
+  });
+
+  app.get("/api/blog/:slug", async (req: Request, res: Response) => {
+    try {
+      const { slug } = req.params;
+      const post = await storage.getBlogPostBySlug(slug);
+      
+      if (!post || post.status !== "published") {
+        return res.status(404).json({ error: "Blog post not found" });
+      }
+      
+      res.json(post);
+    } catch (error) {
+      console.error("Error fetching blog post:", error);
+      res.status(500).json({ error: "Failed to fetch blog post" });
+    }
+  });
+
   // Get contact submissions (admin endpoint)
-  app.get("/api/admin/contacts", async (req: Request, res: Response) => {
+  app.get("/api/admin/contacts", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
     try {
       const submissions = await storage.getContactSubmissions();
       res.json(submissions);
@@ -169,13 +304,106 @@ export async function registerRoutes(app: Express): Promise<Server> {
   });
 
   // Get newsletter subscriptions (admin endpoint)
-  app.get("/api/admin/newsletter", async (req: Request, res: Response) => {
+  app.get("/api/admin/newsletter", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
     try {
       const subscriptions = await storage.getNewsletterSubscriptions();
       res.json(subscriptions);
     } catch (error) {
       console.error('Error fetching newsletter subscriptions:', error);
       res.status(500).json({ message: "Error fetching subscriptions" });
+    }
+  });
+
+  // Admin blog management endpoints
+  app.get("/api/admin/blog", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
+    try {
+      const posts = await storage.getBlogPosts();
+      res.json(posts);
+    } catch (error) {
+      console.error("Error fetching all blog posts:", error);
+      res.status(500).json({ error: "Failed to fetch blog posts" });
+    }
+  });
+
+  app.post("/api/admin/blog", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
+    try {
+      const postData = insertBlogPostSchema.parse(req.body);
+      const post = await storage.createBlogPost(postData);
+      res.status(201).json(post);
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ error: "Invalid input", details: error.errors });
+      }
+      console.error("Error creating blog post:", error);
+      res.status(500).json({ error: "Failed to create blog post" });
+    }
+  });
+
+  app.put("/api/admin/blog/:id", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
+    try {
+      const { id } = req.params;
+      const postData = insertBlogPostSchema.partial().parse(req.body);
+      const post = await storage.updateBlogPost(id, postData);
+      
+      if (!post) {
+        return res.status(404).json({ error: "Blog post not found" });
+      }
+      
+      res.json(post);
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ error: "Invalid input", details: error.errors });
+      }
+      console.error("Error updating blog post:", error);
+      res.status(500).json({ error: "Failed to update blog post" });
+    }
+  });
+
+  app.delete("/api/admin/blog/:id", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
+    try {
+      const { id } = req.params;
+      const success = await storage.deleteBlogPost(id);
+      
+      if (!success) {
+        return res.status(404).json({ error: "Blog post not found" });
+      }
+      
+      res.json({ message: "Blog post deleted successfully" });
+    } catch (error) {
+      console.error("Error deleting blog post:", error);
+      res.status(500).json({ error: "Failed to delete blog post" });
+    }
+  });
+
+  // Admin statistics endpoints
+  app.get("/api/admin/stats", authenticateToken, requireAdmin, async (req: AuthRequest, res: Response) => {
+    try {
+      const [users, blogPosts, contactSubmissions, newsletterSubscriptions] = await Promise.all([
+        storage.listUsers(),
+        storage.getBlogPosts(),
+        storage.getContactSubmissions(),
+        storage.getNewsletterSubscriptions(),
+      ]);
+      
+      const stats = {
+        totalUsers: users.length,
+        totalBlogPosts: blogPosts.length,
+        publishedBlogPosts: blogPosts.filter(post => post.status === "published").length,
+        draftBlogPosts: blogPosts.filter(post => post.status === "draft").length,
+        totalContactSubmissions: contactSubmissions.length,
+        totalNewsletterSubscriptions: newsletterSubscriptions.length,
+        recentContactSubmissions: contactSubmissions
+          .sort((a, b) => (b.createdAt?.getTime() ?? 0) - (a.createdAt?.getTime() ?? 0))
+          .slice(0, 5),
+        recentBlogPosts: blogPosts
+          .sort((a, b) => (b.createdAt?.getTime() ?? 0) - (a.createdAt?.getTime() ?? 0))
+          .slice(0, 5),
+      };
+      
+      res.json(stats);
+    } catch (error) {
+      console.error("Error fetching admin stats:", error);
+      res.status(500).json({ error: "Failed to fetch statistics" });
     }
   });
 

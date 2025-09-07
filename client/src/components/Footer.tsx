@@ -187,11 +187,11 @@ const Footer = () => {
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-primary" />
                 <a 
-                  href="tel:+923000000000" 
+                  href="tel:+923020448732" 
                   className="text-text-secondary hover:text-primary transition-colors"
                   data-testid="link-phone"
                 >
-                  +92 300 0000000
+                  +92 302 0448732
                 </a>
               </div>
               <div className="flex items-center space-x-3">

@@ -12,6 +12,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { useEffect } from "react";
+import { Link } from "wouter";
 
 const newsletterSchema = z.object({
   email: z.string().email("Please enter a valid email address"),
